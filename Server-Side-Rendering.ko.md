@@ -165,7 +165,7 @@ $ npm start
 
 npm script를 실행합니다.
 
-![start](Server-Side-Rendering/start.gif)
+[![start](Server-Side-Rendering/start.gif)](Server-Side-Rendering/start.gif)
 
 위와 같이 3개의 npm script가 동시에 실행되게 됩니다. 
 
@@ -177,17 +177,17 @@ npm script를 실행합니다.
 
 웹브라우저를 열고 <http://localhost:4100>와 <view-source:localhost:4100>을 확인합니다.
 
-![4100](Server-Side-Rendering/4100.png)
+[![4100](Server-Side-Rendering/4100.png)](Server-Side-Rendering/4100.png)
 
 위와 같이 “Server Value”가 뜨면 성공입니다.
 
 이번에는 <http://localhost:3100> 와 <view-source:localhost:3100>을 확인합니다.
 
-![3100](Server-Side-Rendering/3100.png)
+[![3100](Server-Side-Rendering/3100.png)](Server-Side-Rendering/3100.png)
 
 위와 같이 “Server Value”가 뜨면 성공입니다. 
 
-![click](Server-Side-Rendering/click.gif)
+[![click](Server-Side-Rendering/click.gif)](Server-Side-Rendering/click.gif)
 
 React가 정상적으로 동작하는지 확인하기 위해서 Button을 눌러서 Text가 바뀌는 것을 확인합니다.
 
@@ -239,8 +239,8 @@ $ npm run build
 
 npm script를 실행합니다.
 
-![build](Server-Side-Rendering/build.gif)
-![build](Server-Side-Rendering/build.png)
+[![build](Server-Side-Rendering/build.gif)](Server-Side-Rendering/build.gif)
+[![build](Server-Side-Rendering/build.png)](Server-Side-Rendering/build.png)
 
 위와 같이 `dist/web/`과 `dist/server/`에 빌드된 파일들을 확인할 수 있습니다.
 
@@ -273,7 +273,7 @@ $ pm2 start index.js
 
 PM2로 `dist/server/`를 실행시켜 줍니다.
 
-![pm2](Server-Side-Rendering/pm2.gif)
+[![pm2](Server-Side-Rendering/pm2.gif)](Server-Side-Rendering/pm2.gif)
 
 <http://localhost:4100> 에서 실행을 확인할 수 있습니다.
 
@@ -323,6 +323,6 @@ server {
 $ brew service start nginx
 ```
 
-![nginx](Server-Side-Rendering/nginx.gif)
+[![nginx](Server-Side-Rendering/nginx.gif)](Server-Side-Rendering/nginx.gif)
 
 웹브라우저를 열고 <http://localhost:8000> 을 확인합니다.
