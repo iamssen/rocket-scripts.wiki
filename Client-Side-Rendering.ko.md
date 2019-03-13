@@ -1,5 +1,7 @@
 # Client Side Rendering
 
+> 이 문서의 소스코드는 <https://github.com/iamssen/react-zeroconfig-sample.client-side-rendering>에서 확인할 수 있습니다.
+
 ## Install
 
 ```sh
