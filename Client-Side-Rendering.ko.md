@@ -101,7 +101,7 @@ $ npm start
 
 npm script를 실행합니다.
 
-![start](Client-Side-Rendering/start.gif)
+[![start](Client-Side-Rendering/start.gif)](Client-Side-Rendering/start.gif)
 
 웹브라우저를 열고, <http://localhost:3100> 에 접속합니다.
 
@@ -113,7 +113,7 @@ npm script를 실행합니다.
 
 `src/_entry/app.jsx` 파일을 열고, “Hello World!” 문구를 수정해봅니다.
 
-![hmr](Client-Side-Rendering/hmr.gif)
+[![hmr](Client-Side-Rendering/hmr.gif)](Client-Side-Rendering/hmr.gif)
 
 웹브라우저 상에서 실시간으로 수정 사항이 반영되는 것을 확인할 수 있습니다.
 
@@ -156,8 +156,8 @@ $ npm run build
 
 npm script를 실행합니다.
 
-![build](Client-Side-Rendering/build.gif)
-![build](Client-Side-Rendering/build.png)
+[![build](Client-Side-Rendering/build.gif)](Client-Side-Rendering/build.gif)
+[![build](Client-Side-Rendering/build.png)](Client-Side-Rendering/build.png)
 
 `dist/web/` 디렉토리에 js, html 파일들이 빌드된 것을 확인할 수 있습니다.
 
@@ -179,6 +179,6 @@ $ http-server . -p 9990
 
 `dist/web/` 디렉토리로 이동한 다음, Port 9990으로 Web Server를 실행해봅니다.
 
-![http-server](Client-Side-Rendering/http-server.gif)
+[![http-server](Client-Side-Rendering/http-server.gif)](Client-Side-Rendering/http-server.gif)
 
 <http://localhost:9990> 에 접속해서 확인할 수 있습니다.
