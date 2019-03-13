@@ -19,11 +19,11 @@ $ npm install react-zeroconfig multiplerun --save-dev
 
 필요한 모듈들을 설치해줍니다
 
-- `react`, `react-dom` React
-- `react-app-polyfill` IE 지원을 위한 Polyfill
-- `express` Server Side Rendering을 위한 Server를 실행시킬 Express.js
-- `react-zeroconfig` Zeroconfig
-- `multiplerun` Server Side Rendering 테스트는 여러개의 Terminal 실행을 필요로 합니다. Terminal들을 일괄 실행하기 위해 필요한 모듈입니다.
+- `react`, `react-dom`: React
+- `react-app-polyfill`: IE 지원을 위한 Polyfill
+- `express`: Server Side Rendering을 위한 Server를 실행시킬 Express.js
+- `react-zeroconfig`: Zeroconfig
+- `multiplerun`: Server Side Rendering 테스트는 여러개의 Terminal 실행을 필요로 합니다. Terminal들을 일괄 실행하기 위해 필요한 모듈입니다.
 
 ## Code 작성하기
 
@@ -154,12 +154,11 @@ app.listen(port, () => {
 }
 ```
 
+- `zeroconfig web.dev.start`: `webpack-dev-middleware`, `webpack-hot-middleware`, `browser-sync` 등을 조합해서 개발용 Server를 실행시킵니다.
+- `zeroconfig web.server.dev.build.watch`: Webpack watch mode를 사용해서 `src/_server/index.jsx` 파일을 `dist-dev/server/index.js` 파일로 지속적으로 빌드합니다.
+- `zeroconfig web.server.dev.start`: Nodemon을 사용해서 `dist-dev/server/index.js` 파일을 실행시키고, 업데이트가 있을때마다 자동으로 재실행 시킵니다.
 
-- `zeroconfig web.dev.start`는 `webpack-dev-middleware`, `webpack-hot-middleware`, `browser-sync` 등을 조합해서 개발용 Server를 실행시킵니다.
-- `zeroconfig web.server.dev.build.watch`는 Webpack watch mode를 사용해서 `src/_server/index.jsx` 파일을 `dist-dev/server/index.js` 파일로 지속적으로 빌드합니다.
-- `zeroconfig web.server.dev.start`는 Nodemon을 사용해서 `dist-dev-server/index.js` 파일을 실행시키고, 업데이트가 있을때마다 자동으로 재실행 시킵니다.
-
-위의 3개 Script를 동시에 실행시키기 위해서 Terminal 창을 일일히 여는 것은 굉장히 불편한 일이기 때문에 `multiplerun`을 사용해서 Script들을 일괄적으로 실행시킵니다. https://www.npmjs.com/package/multiplerun
+위의 3개 Script를 동시에 실행시키기 위해서 Terminal 창을 일일히 여는 것은 굉장히 불편한 일이기 때문에 `multiplerun`을 사용해서 Script들을 일괄적으로 실행시킵니다. <https://www.npmjs.com/package/multiplerun>
 
 ```sh
 $ npm start
@@ -232,8 +231,8 @@ React가 정상적으로 동작하는지 확인하기 위해서 Button을 눌러
 }
 ```
 
-- `zeroconfig web.build` Webpack을 사용해서 웹브라우저에서 실행할 수 있는 결과물을 `/dist/app` 디렉토리로 빌드합니다.
-- `zeroconfig web.server.build` Webpack을 사용해서 Node.js에서 실행할 수 있는 결과물을 `/dist/server` 디렉토리로 빌드합니다.
+- `zeroconfig web.build`: Webpack을 사용해서 웹브라우저에서 실행할 수 있는 결과물을 `/dist/app` 디렉토리로 빌드합니다.
+- `zeroconfig web.server.build`: Webpack을 사용해서 Node.js에서 실행할 수 있는 결과물을 `/dist/server` 디렉토리로 빌드합니다.
 
 ```sh
 $ npm run build
@@ -286,7 +285,7 @@ $ cd /usr/local/etc/nginx/servers
 $ nano test-server.conf
 ```
 
-`nano`를 사용하던 `vi`를 사용하던 `subl`을 사용하던 어쨌든 `test-server.conf` 파일을 만듭니다.
+`test-server.conf` 파일을 만듭니다.
 
 ```
 server {

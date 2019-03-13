@@ -19,9 +19,9 @@ $ npm install react-zeroconfig --save-dev
 
 필요한 모듈들을 설치해줍니다.
 
-- `react`, `react-dom` React
-- `react-app-polyfill` IE를 지원하기 위한 Polyfill
-- `react-zeroconfig` Zeroconfig
+- `react`, `react-dom`: React
+- `react-app-polyfill`: IE를 지원하기 위한 Polyfill
+- `react-zeroconfig`: Zeroconfig
 
 ## Code 작성하기
 
@@ -150,7 +150,7 @@ npm script를 실행합니다.
 
 위와 같이 npm script를 추가해줍니다.
 
-- `zeroconfig web.build` Webpack을 사용해서 웹브라우저에서 실행할 수 있는 결과물을 `dist/web/` 디렉토리로 빌드합니다.
+- `zeroconfig web.build`: Webpack을 사용해서 웹브라우저에서 실행할 수 있는 결과물을 `dist/web/` 디렉토리로 빌드합니다.
 
 ```sh
 $ npm run build
