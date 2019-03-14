@@ -7,3 +7,4 @@
 
 - [Client Side Rendering](Client-Side-Rendering.ko)
 - [Server Side Rendering](Server-Side-Rendering.ko)
+- [Typescript](Typescript.ko)
