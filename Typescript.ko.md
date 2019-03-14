@@ -2,6 +2,8 @@
 
 이 예제는 [Client Side Rendering](Client-Side-Rendering.ko)에서 이어집니다.
 
+> 이 문서의 소스코드는 <https://github.com/iamssen/react-zeroconfig-sample.typescript>에서 확인할 수 있습니다.
+
 ## Typescript 설치하고, `tsconfig.json` 파일 생성하기
 
 Typescript를 설치합니다.
